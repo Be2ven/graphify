@@ -1,0 +1,8 @@
+# Keep the Graphify graph under the Free plan limit: index only the graphify/ source package.
+/tests/
+/tools/
+/worked/
+/docs/
+/scripts/
+/skills/
+/hooks/
